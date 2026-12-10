@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beena | MCA Graduate &amp; Aspiring Software Developer</title>
+  <meta name="description" content="Portfolio of Beena, an MCA graduate (CGPA 8.36/10) and aspiring software developer learning web development, Python and cloud security.">
+  <meta name="author" content="Beena">
+  <meta property="og:title" content="Beena | Aspiring Software Developer">
+  <meta property="og:description" content="MCA graduate building projects in Python and web development.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#060b1f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="nav" id="nav">
+    <a class="logo" href="#home" aria-label="Beena, home">Beena<span>.dev</span></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+    <nav id="menu" class="menu" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#learning">Learning</a><a href="#projects">Projects</a>
+      <a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HOME ===== -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="chip"><span class="dot"></span> Open to entry-level opportunities</p>
+        <h1>Hi, I'm Beena.<br>I'm learning to build <span class="grad" id="typed">software</span><span class="caret">|</span></h1>
+        <p class="lead">MCA graduate and aspiring software developer. I'm early in my journey, building real projects in Python and web technologies, one commit at a time.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">View my projects</a>
+          <button class="btn ghost" id="resumeBtn" type="button">Download resume</button>
+          <a class="btn ghost" id="emailBtn" href="#contact">Email me</a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <div class="ring">
+          <div class="photo glass">
+            <img id="profileImg" src="photo.png" alt="Portrait of Beena">
+            <div class="fallback" id="photoFallback" hidden>V</div>
+          </div>
+        </div>
+        <input type="file" id="photoInput" accept="image/*" hidden>
+       
+        <div class="code glass" aria-hidden="true">
+          <b>Beena</b>.status = <em>"learning"</em><br>
+          <b>Beena</b>.cgpa = <em>8.36</em>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="sec">
+      <h2>About me</h2>
+      <div class="about">
+        <p>I'm an MCA graduate from Sant Baba Bhag Singh University with a CGPA of 8.36/10, and I hold a BCA degree. I enjoy turning ideas into small working programs and I'm honest about where I am: a beginner, learning steadily and building every week.</p>
+        <div class="glass facts">
+          <div><strong>8.36</strong><span>MCA CGPA out of 10</span></div>
+          <div><strong>2</strong><span>Degrees: MCA and BCA</span></div>
+          <div><strong>45</strong><span>Day AWS training</span></div>
+        </div>
+      </div>
+      <ul class="tags"><li>Problem solving</li><li>Web development</li><li>Python scripting</li><li>Cloud and security basics</li></ul>
+      <p class="goal glass"><strong>Career goal:</strong> to grow into a software developer by working on a team, learning from experienced engineers and shipping useful products.</p>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+<section id="skills" class="sec">
+  <h2>Skills</h2>
+  <p class="sub">Levels show where I honestly stand today.</p>
+  <div class="grid skills" id="skillGrid">
+    <div class="glass card"><h3>Python</h3><p>Intermediate</p></div>
+    <div class="glass card"><h3>HTML &amp; CSS</h3><p>Intermediate</p></div>
+    <div class="glass card"><h3>JavaScript</h3><p>Beginner</p></div>
+    <div class="glass card"><h3>SQL</h3><p>Academic</p></div>
+    <div class="glass card"><h3>AWS &amp; Security</h3><p>45-Day Training</p></div>
+    <div class="glass card"><h3>Git &amp; GitHub</h3><p>Beginner</p></div>
+  </div>
+</section>
+
+    <!-- ===== CURRENTLY LEARNING ===== -->
+    <section id="learning" class="sec">
+      <h2>Currently learning</h2>
+      <p class="sub">The MERN-style stack is my next focus.</p>
+      <div class="grid three">
+        <article class="glass card"><h3>React.js</h3><p>Components, props, state and building interactive interfaces.</p></article>
+        <article class="glass card"><h3>Node.js</h3><p>Server-side JavaScript, APIs and how a backend fits together.</p></article>
+        <article class="glass card"><h3>MongoDB</h3><p>Storing and querying data in a NoSQL database.</p></article>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="sec">
+      <h2>Projects</h2>
+      <div class="grid two">
+        <article class="glass card project">
+          <span class="badge">Python</span>
+          <h3>Password Strength Checker</h3>
+          <p>A program that evaluates a password and tells the user how strong it is, based on length and use of upper-case, lower-case, numbers and special characters, with tips to improve it.</p>
+          <ul class="tags"><li>Python</li><li>Security basics</li></ul>
+          <a class="link" data-repo="password" href="#contact">View code (add link)</a>
+        </article>
+        <article class="glass card project">
+          <span class="badge">Python</span>
+          <h3>Speech Recognition System</h3>
+          <p>A Python application that listens to spoken input and converts it into text, my first step into working with audio and external libraries.</p>
+          <ul class="tags"><li>Python</li><li>Speech to text</li></ul>
+          <a class="link" data-repo="speech" href="#contact">View code (add link)</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section id="education" class="sec">
+      <h2>Education</h2>
+      <ol class="timeline">
+        <li class="glass"><h3>Master of Computer Applications (MCA)</h3><p>Sant Baba Bhag Singh University</p><span>CGPA 8.36 / 10</span></li>
+        <li class="glass"><h3>Bachelor of Computer Applications (BCA)</h3><p>Graduate</p></li>
+        <li class="glass"><h3>AWS Cybersecurity, Cloud and AI Training</h3><p>45-day training programme</p></li>
+      </ol>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="sec">
+      <h2>Let's connect</h2>
+      <p class="sub">I'm looking for an opportunity to learn and contribute. Say hello.</p>
+     <div class="grid three">
+  <a class="glass card contact" id="cEmail" href="mailto:beenamehto0@gmail.com"><h3>Email</h3><p id="tEmail">beenamehto0@gmail.com</p></a>
+  <a class="glass card contact" id="cLinkedin" href="https://www.linkedin.com/in/beenamehto0?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer"><h3>LinkedIn</h3><p id="tLinkedin">linkedin.com/in/beenamehto0</p></a>
+  <a class="glass card contact" id="cGithub" href="https://github.com/beenamehto0-cmd" target="_blank" rel="noopener noreferrer"><h3>GitHub</h3><p id="tGithub">github.com/beenamehto0-cmd</p></a>
+</div>
+      <p class="note">Placeholders: edit the CONFIG block at the top of script.js.</p>
+    </section>
+  </main>
+
+  <footer class="foot">&copy; <span id="year"></span> Beena. Built with HTML, CSS and JavaScript.</footer>
+  <button class="totop" id="toTop" aria-label="Back to top" type="button">&uarr;</button>
+  <script src="script.js"></script>
+</body>
+</html>
